@@ -11,7 +11,7 @@ WhatsApp → Kapso (webhook) → Vercel function → Gemini (חושב + tools) �
 ```
 
 - **Kapso** — מקבל ושולח הודעות WhatsApp Business
-- **Gemini 2.5 Flash** — חשיבה + function calling
+- **Gemini Flash Lite 3.1** — חשיבה + function calling
 - **Maton** — אינטגרציות (Google Calendar, Zoom, Gmail וכל השאר)
 - פריסה ל-**Vercel** + הגדרת webhooks + סנכרון ENV — אוטומטי
 

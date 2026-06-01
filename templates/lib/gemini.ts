@@ -13,7 +13,7 @@ import {
   shouldExtractMemories
 } from './memory';
 
-const MODEL = process.env.GEMINI_MODEL ?? 'gemini-3-flash';
+const MODEL = process.env.GEMINI_MODEL ?? 'gemini-3.1-flash-lite';
 const MAX_ITERATIONS = 6;
 
 let _client: GoogleGenAI | null = null;

@@ -23,7 +23,7 @@ triggers:
 
 בונה ופורס אוטומטית סוכן וואטסאפ חכם:
 - מקבל הודעות WhatsApp דרך **Kapso** (Webhook → Vercel function)
-- חושב עם **Gemini 2.5 Flash** + function calling
+- חושב עם **Gemini Flash Lite 3.1** + function calling
 - מנהל יומן Google + Zoom (וכל אינטגרציה אחרת) דרך **Maton**
 - עונה בעברית בקול של עמיחי שקל / AI Master (טון הורמוזי, ישיר, North-Star למועדון)
 - שומר היסטוריית שיחה (local או Upstash Redis)

@@ -3,7 +3,7 @@
 ## Stack
 
 - **SDK:** `@google/genai` (the new official SDK; legacy `@google/generative-ai` is deprecated)
-- **Model:** `gemini-2.5-flash` (production-ready, Hebrew quality good, fast, cheap)
+- **Model:** `gemini-3.1-flash-lite` (production-ready, Hebrew quality good, fast, cheap)
 - **Install:** `npm install @google/genai`
 
 ```bash
@@ -90,7 +90,7 @@ async function handleMessage(userText: string, history: any[] = []) {
   let iteration = 0;
   while (iteration++ < MAX_ITERATIONS) {
     const response = await client.models.generateContent({
-      model: 'gemini-2.5-flash',
+      model: 'gemini-3.1-flash-lite',
       contents: history,
       config: {
         tools: [{ functionDeclarations: declarations }],
@@ -172,7 +172,7 @@ For long instructions, use a multi-line template literal stored in `lib/prompts.
 
 ## Pricing (May 2026)
 
-**Gemini 2.5 Flash:** ~$0.50/1M input, ~$3/1M output tokens. Free tier with rate limits.
+**Gemini Flash Lite 3.1:** ~$0.50/1M input, ~$3/1M output tokens. Free tier with rate limits.
 
 For ~500 tokens per WhatsApp turn × 1,000 messages/day ≈ **$15/month** at scale. Free tier covers light usage.
 

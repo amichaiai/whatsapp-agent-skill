@@ -2,7 +2,7 @@
 
 בוט מזכיר ב-WhatsApp לעמיחי שקל. שילוב של:
 - **Kapso** — ספק WhatsApp Business
-- **Gemini 3 Flash** — מנוע שפה
+- **Gemini Flash Lite 3.1** — מנוע שפה
 - **Maton** — חיבור ל-Google Calendar
 
 ## איך זה עובד
@@ -77,7 +77,7 @@ npx vercel deploy --prod --yes
 
 ## עלויות צפויות
 
-- **Gemini 3 Flash**: $0.50/1M input, $3/1M output. תרחיש 100 שיחות יומיות = ~$5/חודש.
+- **Gemini Flash Lite 3.1**: $0.50/1M input, $3/1M output. תרחיש 100 שיחות יומיות = ~$5/חודש.
 - **Kapso**: free tier עד 2,000 הודעות/חודש.
 - **Maton**: לפי תוכנית.
 - **Vercel**: free tier מספיק להתחלה.
